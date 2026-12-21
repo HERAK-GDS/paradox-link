@@ -1,7 +1,8 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="refresh" content="0; url=https://ceremony-regulated-subscriber-article.trycloudflare.com">
 <title>PARADOX</title>
-<style>body{background:#0b0818;color:#eee;font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}a{color:#8f7cff}</style>
-<script>location.replace("https://ceremony-regulated-subscriber-article.trycloudflare.com")</script></head>
-<body><p>PARADOX 로 이동 중…<br><a href="https://ceremony-regulated-subscriber-article.trycloudflare.com">자동으로 안 넘어가면 여기를 누르세요</a></p></body></html>
+<style>body{background:#0b0818;color:#eee;font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}a{color:#8f7cff}</style></head>
+<body><p id="m">PARADOX 로 이동 중…</p>
+<script>
+fetch('url.txt?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{t=t.trim();if(!/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(t))throw 0;location.replace(t)}).catch(()=>{document.getElementById('m').textContent='주소를 읽지 못했어요. 잠시 후 새로고침해 주세요'})
+</script></body></html>
